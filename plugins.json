@@ -16,7 +16,7 @@
         "version": 9,
         "internalName": "HenVids",
         "description": "HenVids - free 1080p hentai videos, series and studios",
-        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/HenVids.cs3",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-87-20261212130622/HenVids.cs3",
         "name": "HenVids"
     },
     {
@@ -35,7 +35,7 @@
         "version": 18,
         "internalName": "Pornhub",
         "description": "Pornhub test provider - personal likes, favourites and playlists plus public rows",
-        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/Pornhub.cs3",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-87-20261212130622/Pornhub.cs3",
         "name": "Pornhub"
     },
     {
@@ -55,7 +55,7 @@
         "version": 4,
         "internalName": "RouVideo",
         "description": "rou.video test provider - HLS chain behind a local proxy",
-        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/RouVideo.cs3",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-87-20261212130622/RouVideo.cs3",
         "name": "RouVideo"
     },
     {
@@ -72,7 +72,7 @@
         "version": 10,
         "internalName": "MissAV",
         "description": "",
-        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/MissAV.c3.cs3",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-87-20261212130622/MissAV.c3.cs3",
         "name": "MissAV"
     }
 ]
