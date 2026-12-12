@@ -1,0 +1,135 @@
+[
+    {
+        "fileHash": "sha256-cb00840e2cb352a44968acce3bf8e53dc4548b3dd3c4c30402e96ada9a99dd14",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 41151,
+        "status": 3,
+        "language": "en",
+        "authors": [
+            "mewsono"
+        ],
+        "tvTypes": [
+            "Anime",
+            "AnimeMovie"
+        ],
+        "version": 3,
+        "internalName": "AnikotoCf",
+        "description": "anikototv.bz via the app's own cloudflareKiller (educational)",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/AnikotoCf.cs3",
+        "name": "AnikotoCf"
+    },
+    {
+        "fileHash": "sha256-c82f7d8d4ff52f44b7cefaac1bebb37cf62065425e98d3629fa9deaa24b04e43",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 27588,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "me"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 9,
+        "internalName": "HenVids",
+        "description": "HenVids - free 1080p hentai videos, series and studios",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/HenVids.cs3",
+        "name": "HenVids"
+    },
+    {
+        "fileHash": "sha256-fbd188428dd000488654c5c8bb29c8afb0a93f475f141c25c6795ba6288b2d3f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 8491,
+        "status": 3,
+        "language": "en",
+        "authors": [
+            "you"
+        ],
+        "tvTypes": [
+            "Movie",
+            "Others"
+        ],
+        "version": 1,
+        "internalName": "MyProvider",
+        "description": "Personal test provider - public domain sample videos",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/MyProvider.cs3",
+        "name": "MyProvider"
+    },
+    {
+        "fileHash": "sha256-ca11d5d1a3aff14f93ae0da90c218e4d9babcc1b18c947b72cf3dac724cb97b2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 76170,
+        "status": 3,
+        "language": "en",
+        "authors": [
+            "mewsono"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 14,
+        "internalName": "Pornhub",
+        "description": "Pornhub test provider - personal likes, favourites and playlists plus public rows",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/Pornhub.cs3",
+        "name": "Pornhub"
+    },
+    {
+        "fileHash": "sha256-57d580cc662714d7e498097e7bb1b763ce285b065170f9f1ee9685e3d2d4047b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 38848,
+        "status": 3,
+        "language": "zh",
+        "authors": [
+            "mewsono"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 4,
+        "internalName": "RouVideo",
+        "description": "rou.video test provider - HLS chain behind a local proxy",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/RouVideo.cs3",
+        "name": "RouVideo"
+    },
+    {
+        "fileHash": "sha256-1a8f8bd320d8227c7df103465900f45bfec2870d17442f126ddb9aa90241b54e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 17584,
+        "status": 1,
+        "language": "en",
+        "authors": [],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 2,
+        "internalName": "AllManga",
+        "description": "",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/AllManga-FIXED-ShortName.cs3",
+        "name": "AllManga"
+    },
+    {
+        "fileHash": "sha256-45a5305e2a4c2e5b5aea2cc93c4dadc863ea3a7903a324c37fa50501cf63b607",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 23688,
+        "status": 1,
+        "language": "en",
+        "authors": [],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 10,
+        "internalName": "MissAV",
+        "description": "",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/MissAV.c3.cs3",
+        "name": "MissAV"
+    }
+]
