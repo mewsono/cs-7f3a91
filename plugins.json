@@ -16,7 +16,7 @@
         "version": 3,
         "internalName": "AnikotoCf",
         "description": "anikototv.bz via the app's own cloudflareKiller (educational)",
-        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/AnikotoCf.cs3",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-81-20261212071223/AnikotoCf.cs3",
         "name": "AnikotoCf"
     },
     {
@@ -36,7 +36,7 @@
         "version": 9,
         "internalName": "HenVids",
         "description": "HenVids - free 1080p hentai videos, series and studios",
-        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/HenVids.cs3",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-81-20261212071223/HenVids.cs3",
         "name": "HenVids"
     },
     {
@@ -56,7 +56,7 @@
         "version": 1,
         "internalName": "MyProvider",
         "description": "Personal test provider - public domain sample videos",
-        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/MyProvider.cs3",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-81-20261212071223/MyProvider.cs3",
         "name": "MyProvider"
     },
     {
@@ -75,7 +75,7 @@
         "version": 15,
         "internalName": "Pornhub",
         "description": "Pornhub test provider - personal likes, favourites and playlists plus public rows",
-        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/Pornhub.cs3",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-81-20261212071223/Pornhub.cs3",
         "name": "Pornhub"
     },
     {
@@ -95,7 +95,7 @@
         "version": 4,
         "internalName": "RouVideo",
         "description": "rou.video test provider - HLS chain behind a local proxy",
-        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/RouVideo.cs3",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-81-20261212071223/RouVideo.cs3",
         "name": "RouVideo"
     },
     {
@@ -112,7 +112,7 @@
         "version": 2,
         "internalName": "AllManga",
         "description": "",
-        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/AllManga-FIXED-ShortName.cs3",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-81-20261212071223/AllManga-FIXED-ShortName.cs3",
         "name": "AllManga"
     },
     {
@@ -129,7 +129,7 @@
         "version": 10,
         "internalName": "MissAV",
         "description": "",
-        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/MissAV.c3.cs3",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-81-20261212071223/MissAV.c3.cs3",
         "name": "MissAV"
     }
 ]
