@@ -1,0 +1,8 @@
+{
+  "name": "cs-7f3a91",
+  "description": "mewsono's CloudStream repository",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/mewsono/cs-7f3a91/main/builds/plugins.json"
+  ]
+}
