@@ -1,0 +1,141 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=3xchina.page",
+        "fileHash": "sha256-829c72fe55a66caef8e6a2fe3b21f8d45bee4366f3dfc999491ab2e652221ffb",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 32473,
+        "status": 1,
+        "language": "zh",
+        "authors": [
+            "ByAyzen",
+            "mewsono"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 5,
+        "internalName": "3XChina",
+        "description": "3XChina provider with landscape homepage cards",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/3XChina.cs3",
+        "name": "3XChina"
+    },
+    {
+        "fileHash": "sha256-1bd945267b0bad26d745fb9b3ab7bcaf414a15d9d89729e826215e4ea6e67cfe",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 28340,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "me"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 14,
+        "internalName": "HenVids",
+        "description": "HenVids - free 1080p hentai videos, series and studios",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/HenVids.cs3",
+        "name": "HenVids"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=tube.perverzija.com",
+        "fileHash": "sha256-51360324470f6edb326b563513027c2e86b292e179af003cd92e9e23daf341ad",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 37129,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "kraptor",
+            "mewsono"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 7,
+        "internalName": "PerverZija",
+        "description": "PerverZija provider with landscape homepage cards",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/PerverZija.cs3",
+        "name": "PerverZija"
+    },
+    {
+        "fileHash": "sha256-d3c7245f622b173f2ed3b67ae76fcbc3ab969cc625c3d155cb8725607c36665b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 79943,
+        "status": 3,
+        "language": "en",
+        "authors": [
+            "mewsono"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 18,
+        "internalName": "Pornhub",
+        "description": "Pornhub test provider - personal likes, favourites and playlists plus public rows",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/Pornhub.cs3",
+        "name": "Pornhub"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=www.porntrex.com",
+        "fileHash": "sha256-975eda31e4e5e27b468cc8172bc39514898db251f1a0870775baafae7a6333a8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 27166,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "ByAyzen",
+            "mewsono"
+        ],
+        "tvTypes": [
+            "Movie"
+        ],
+        "version": 5,
+        "internalName": "Porntrex",
+        "description": "Porntrex provider with landscape homepage cards",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/Porntrex.cs3",
+        "name": "Porntrex"
+    },
+    {
+        "fileHash": "sha256-57d580cc662714d7e498097e7bb1b763ce285b065170f9f1ee9685e3d2d4047b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 38848,
+        "status": 3,
+        "language": "zh",
+        "authors": [
+            "mewsono"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 4,
+        "internalName": "RouVideo",
+        "description": "rou.video test provider - HLS chain behind a local proxy",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/RouVideo.cs3",
+        "name": "RouVideo"
+    },
+    {
+        "fileHash": "sha256-45a5305e2a4c2e5b5aea2cc93c4dadc863ea3a7903a324c37fa50501cf63b607",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 23688,
+        "status": 1,
+        "language": "en",
+        "authors": [],
+        "tvTypes": [
+            "Others"
+        ],
+        "version": 10,
+        "internalName": "MissAV",
+        "description": "",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/builds/MissAV.c3.cs3",
+        "name": "MissAV"
+    }
+]
