@@ -1,0 +1,118 @@
+[
+    {
+        "fileHash": "sha256-3f8760b90169f887cd82b6e1fe3cc11ef8627cbefe8b3026b7a33606c73661e8",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 28317,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "me"
+        ],
+        "tvTypes": [
+            "NSFW"
+        ],
+        "version": 16,
+        "internalName": "HenVids",
+        "description": "HenVids - free 1080p hentai videos, series and studios",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-103-20270102065054/HenVids.cs3",
+        "name": "HenVids"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=tube.perverzija.com",
+        "fileHash": "sha256-6d0b72319fc598da2ba4f29a93dfcafaf2ab72de36c2a56f3e27377dc5e94619",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 38990,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "kraptor",
+            "mewsono"
+        ],
+        "tvTypes": [
+            "NSFW"
+        ],
+        "version": 10,
+        "internalName": "PerverZija",
+        "description": "PerverZija provider with landscape homepage cards",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-103-20270102065054/PerverZija.cs3",
+        "name": "PerverZija"
+    },
+    {
+        "fileHash": "sha256-6a4b632ea720a587f6f581b5c57b0d77e6a6e7cc467d619b0d0928541cab9ea5",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 79932,
+        "status": 3,
+        "language": "en",
+        "authors": [
+            "mewsono"
+        ],
+        "tvTypes": [
+            "NSFW"
+        ],
+        "version": 20,
+        "internalName": "Pornhub",
+        "description": "Pornhub test provider - personal likes, favourites and playlists plus public rows",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-103-20270102065054/Pornhub.cs3",
+        "name": "Pornhub"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?sz=64&domain=www.porntrex.com",
+        "fileHash": "sha256-ac6c4122b4573b5f3d111c3f18fcd9e6a47839943813af53dcfc3cb3483d9a34",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 32441,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "ByAyzen",
+            "mewsono"
+        ],
+        "tvTypes": [
+            "NSFW"
+        ],
+        "version": 8,
+        "internalName": "Porntrex",
+        "description": "Porntrex provider with landscape homepage cards",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-103-20270102065054/Porntrex.cs3",
+        "name": "Porntrex"
+    },
+    {
+        "fileHash": "sha256-79ddd384d8c282a8b339d70e3fc75f7af512d5fbb49ed22236ba06825d2d3890",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 38776,
+        "status": 3,
+        "language": "zh",
+        "authors": [
+            "mewsono"
+        ],
+        "tvTypes": [
+            "NSFW"
+        ],
+        "version": 6,
+        "internalName": "RouVideo",
+        "description": "rou.video test provider - HLS chain behind a local proxy",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-103-20270102065054/RouVideo.cs3",
+        "name": "RouVideo"
+    },
+    {
+        "fileHash": "sha256-45a5305e2a4c2e5b5aea2cc93c4dadc863ea3a7903a324c37fa50501cf63b607",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/mewsono/cs-7f3a91",
+        "fileSize": 23688,
+        "status": 1,
+        "language": "en",
+        "authors": [],
+        "tvTypes": [
+            "NSFW"
+        ],
+        "version": 10,
+        "internalName": "MissAV",
+        "description": "",
+        "url": "https://raw.githubusercontent.com/mewsono/cs-7f3a91/build-103-20270102065054/MissAV.c3.cs3",
+        "name": "MissAV"
+    }
+]
